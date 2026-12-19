@@ -1,0 +1,128 @@
+{
+  "source_name": "UCI Heart Disease Dataset (Cleveland Processed)",
+  "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "selected_file": "processed.cleveland.data",
+  "selection_reason": "The Cleveland processed file is the canonical UCI Heart Disease benchmark cited in the official documentation (heart-disease.names). It contains 303 unique patient records with 0 duplicate rows, 0 missing values across the six required features, 0 impossible zero readings for blood pressure or cholesterol, and a balanced binary class distribution.",
+  "raw_rows": 303,
+  "raw_columns": 14,
+  "cleaned_rows": 303,
+  "selected_features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "thalach"
+  ],
+  "duplicate_rows_removed": 0,
+  "missing_values_all_14": {
+    "ca": 4,
+    "thal": 2
+  },
+  "missing_values_selected_6": {},
+  "original_num_distribution": {
+    "0": 164,
+    "1": 55,
+    "2": 36,
+    "3": 35,
+    "4": 13
+  },
+  "binary_target_distribution": {
+    "0": 164,
+    "1": 139
+  },
+  "feature_stats": {
+    "age": {
+      "min": 29.0,
+      "max": 77.0,
+      "mean": 54.44,
+      "median": 56.0,
+      "std": 9.04
+    },
+    "sex": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.68,
+      "median": 1.0,
+      "std": 0.47
+    },
+    "cp": {
+      "min": 1.0,
+      "max": 4.0,
+      "mean": 3.16,
+      "median": 3.0,
+      "std": 0.96
+    },
+    "trestbps": {
+      "min": 94.0,
+      "max": 200.0,
+      "mean": 131.69,
+      "median": 130.0,
+      "std": 17.6
+    },
+    "chol": {
+      "min": 126.0,
+      "max": 564.0,
+      "mean": 246.69,
+      "median": 241.0,
+      "std": 51.78
+    },
+    "thalach": {
+      "min": 71.0,
+      "max": 202.0,
+      "mean": 149.61,
+      "median": 153.0,
+      "std": 22.88
+    }
+  },
+  "uci_versions_compared": [
+    {
+      "file": "processed.cleveland.data",
+      "institution": "Cleveland Clinic Foundation",
+      "rows": 303,
+      "columns": 14,
+      "missing_all_14": 6,
+      "missing_selected_6": 0,
+      "zero_chol": 0,
+      "zero_trestbps": 0,
+      "duplicate_rows": 0,
+      "selected": true
+    },
+    {
+      "file": "processed.hungarian.data",
+      "institution": "Hungarian Institute of Cardiology",
+      "rows": 294,
+      "columns": 14,
+      "missing_all_14": 782,
+      "missing_selected_6": 25,
+      "zero_chol": 0,
+      "zero_trestbps": 0,
+      "duplicate_rows": 1,
+      "selected": false
+    },
+    {
+      "file": "processed.switzerland.data",
+      "institution": "University Hospital, Zurich",
+      "rows": 123,
+      "columns": 14,
+      "missing_all_14": 273,
+      "missing_selected_6": 3,
+      "zero_chol": 123,
+      "zero_trestbps": 0,
+      "duplicate_rows": 0,
+      "selected": false
+    },
+    {
+      "file": "processed.va.data",
+      "institution": "V.A. Medical Center, Long Beach",
+      "rows": 200,
+      "columns": 14,
+      "missing_all_14": 698,
+      "missing_selected_6": 116,
+      "zero_chol": 49,
+      "zero_trestbps": 1,
+      "duplicate_rows": 1,
+      "selected": false
+    }
+  ]
+}

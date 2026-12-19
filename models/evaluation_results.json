@@ -1,0 +1,184 @@
+{
+  "generated_at_utc": "2026-12-19T13:19:13.469395+00:00",
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_samples": 242,
+  "test_samples": 61,
+  "train_class_distribution": {
+    "0": 131,
+    "1": 111
+  },
+  "test_class_distribution": {
+    "0": 33,
+    "1": 28
+  },
+  "features_used": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "thalach"
+  ],
+  "selection_criterion": "Highest F1-Score on the held-out test set (tie-breakers: Accuracy, Recall, Precision).",
+  "best_model_name": "Support Vector Machine (SVM)",
+  "best_model_file": "models/best_model.joblib",
+  "best_model_metrics": {
+    "model_name": "Support Vector Machine (SVM)",
+    "accuracy": 0.8688524590163934,
+    "precision": 0.8846153846153846,
+    "recall": 0.8214285714285714,
+    "f1_score": 0.8518518518518519,
+    "confusion_matrix": [
+      [
+        30,
+        3
+      ],
+      [
+        5,
+        23
+      ]
+    ],
+    "tn": 30,
+    "fp": 3,
+    "fn": 5,
+    "tp": 23,
+    "cv_train_accuracy_mean": 0.7396258503401361,
+    "cv_train_accuracy_std": 0.03384802383690865,
+    "cv_train_f1_mean": 0.702176064464394,
+    "cv_train_f1_std": 0.0462788124889208,
+    "model_file": "models/svm.joblib"
+  },
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.8360655737704918,
+      "precision": 0.8461538461538461,
+      "recall": 0.7857142857142857,
+      "f1_score": 0.8148148148148148,
+      "confusion_matrix": [
+        [
+          29,
+          4
+        ],
+        [
+          6,
+          22
+        ]
+      ],
+      "tn": 29,
+      "fp": 4,
+      "fn": 6,
+      "tp": 22,
+      "cv_train_accuracy_mean": 0.7726190476190476,
+      "cv_train_accuracy_std": 0.03289222926304804,
+      "cv_train_f1_mean": 0.7420202020202019,
+      "cv_train_f1_std": 0.031233852067067476,
+      "model_file": "models/logistic_regression.joblib"
+    },
+    {
+      "model_name": "K-Nearest Neighbors (KNN)",
+      "accuracy": 0.8032786885245902,
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1_score": 0.8,
+      "confusion_matrix": [
+        [
+          25,
+          8
+        ],
+        [
+          4,
+          24
+        ]
+      ],
+      "tn": 25,
+      "fp": 8,
+      "fn": 4,
+      "tp": 24,
+      "cv_train_accuracy_mean": 0.7190476190476189,
+      "cv_train_accuracy_std": 0.008543273865718614,
+      "cv_train_f1_mean": 0.7122315428381241,
+      "cv_train_f1_std": 0.02754339762797095,
+      "model_file": "models/knn.joblib"
+    },
+    {
+      "model_name": "Decision Tree",
+      "accuracy": 0.7540983606557377,
+      "precision": 0.7407407407407407,
+      "recall": 0.7142857142857143,
+      "f1_score": 0.7272727272727273,
+      "confusion_matrix": [
+        [
+          26,
+          7
+        ],
+        [
+          8,
+          20
+        ]
+      ],
+      "tn": 26,
+      "fp": 7,
+      "fn": 8,
+      "tp": 20,
+      "cv_train_accuracy_mean": 0.7147959183673469,
+      "cv_train_accuracy_std": 0.06123830626415511,
+      "cv_train_f1_mean": 0.6582843369685476,
+      "cv_train_f1_std": 0.09063579975099938,
+      "model_file": "models/decision_tree.joblib"
+    },
+    {
+      "model_name": "Support Vector Machine (SVM)",
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8846153846153846,
+      "recall": 0.8214285714285714,
+      "f1_score": 0.8518518518518519,
+      "confusion_matrix": [
+        [
+          30,
+          3
+        ],
+        [
+          5,
+          23
+        ]
+      ],
+      "tn": 30,
+      "fp": 3,
+      "fn": 5,
+      "tp": 23,
+      "cv_train_accuracy_mean": 0.7396258503401361,
+      "cv_train_accuracy_std": 0.03384802383690865,
+      "cv_train_f1_mean": 0.702176064464394,
+      "cv_train_f1_std": 0.0462788124889208,
+      "model_file": "models/svm.joblib"
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.819672131147541,
+      "precision": 0.8148148148148148,
+      "recall": 0.7857142857142857,
+      "f1_score": 0.8,
+      "confusion_matrix": [
+        [
+          28,
+          5
+        ],
+        [
+          6,
+          22
+        ]
+      ],
+      "tn": 28,
+      "fp": 5,
+      "fn": 6,
+      "tp": 22,
+      "cv_train_accuracy_mean": 0.7518707482993198,
+      "cv_train_accuracy_std": 0.05939161705967687,
+      "cv_train_f1_mean": 0.7313060164140784,
+      "cv_train_f1_std": 0.06284818903588647,
+      "model_file": "models/random_forest.joblib"
+    }
+  ]
+}

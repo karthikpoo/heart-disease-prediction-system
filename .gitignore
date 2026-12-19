@@ -1,0 +1,28 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & Streamlit secrets (never commit secrets)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# NOTE: data/ and models/ are intentionally NOT ignored so that
+# Streamlit Community Cloud has the official UCI dataset and trained
+# Joblib models immediately available on deployment.
